@@ -25,3 +25,16 @@ Parameter | Required?  | Data type
 ----|------|----
 asciiMath | yes | string
 mathml | yes | string
+
+## Response
+
+JSON [MathML Conversions](#HMathML Conversions)
+
+# Data Types
+
+## MathML Conversions
+
+| Name | Type | Description
+----|------|----
+
+
