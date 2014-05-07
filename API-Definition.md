@@ -30,6 +30,20 @@ mathml | yes | string
 
 JSON [MathML Conversions](#HMathML Conversions)
 
+## Get mathML
+
+`GET http://localhost:1337/mathml/:id`
+
+### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+:id | yes | string
+
+## Response
+
+JSON [MathML Conversions](#HMathML Conversions)
+
 # Data Types
 
 ## MathML Conversions
