@@ -21,5 +21,7 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 
 ### Parameters
 
-
-
+Parameter | Required?  | Data type
+----|------|----
+asciiMath | yes | string
+mathml | yes | string
