@@ -36,5 +36,13 @@ JSON [MathML Conversions](#HMathML Conversions)
 
 | Name | Type | Description
 ----|------|----
+input | string | This will always be mathML
+svg | string | svg markup 
+altText | string | alt text for mathML
+log | string | mathoid log
+success | boolean | true on success
+mathML | string | mathML markup
+asciiMath | string | original ascii math
+cloudUrl | string | url to mathML stored in the cloud
 
 
