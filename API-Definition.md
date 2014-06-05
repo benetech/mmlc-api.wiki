@@ -17,7 +17,7 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 
 ## Request conversion of mathML
 
-`GET http://localhost:1337/mathml/convert`
+`GET http://23.251.135.48:12345/mathml/convert`
 
 ### Parameters
 
