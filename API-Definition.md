@@ -6,7 +6,7 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 
 # Conversion form
 
-/ is an interactive form that allows the user to input ascii math and receive:
+/ is an interactive form that allows the user to input Latex and receive:
 * MathML 
 * MathML Cloud URL
 * SVG 
@@ -31,11 +31,11 @@ mathml | yes | string
 JSON [MathML Conversions](#HMathML Conversions)
 
 ## Example
-http://23.251.135.48:1337/mathml/convert?mathml=%3Cmath%3E%3Cmrow%3E%3Cmi%3Ey%3C%2Fmi%3E%3Cmo%3E%26%23x2212%3B%3C%2Fmo%3E%3Cmsub%3E%3Cmi%3Ey%3C%2Fmi%3E%3Cmn%3E1%3C%2Fmn%3E%3C%2Fmsub%3E%3C%2Fmrow%3E%3C%2Fmath%3E
+http://23.251.135.48:12345/mathml/convert?latex=%5Csum_%7Bn%3D1%7D%5E%5Cinfty
 
-## Get mathML
+## Get Json response
 
-`GET http://localhost:1337/mathml/:id`
+`GET http://23.251.135.48:12345/mathml/:id`
 
 ### Parameters
 
