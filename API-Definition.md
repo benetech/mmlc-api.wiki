@@ -15,9 +15,9 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 
 # Resource Descriptions
 
-## Request conversion of mathML
+## Request conversion of mathML/Latex
 
-`GET http://23.251.135.48:12345/mathml/convert`
+`GET http://23.251.135.48:8888/mathml/convert`
 
 ### Parameters
 
@@ -30,8 +30,14 @@ mathml | yes | string
 
 JSON [MathML Conversions](#HMathML Conversions)
 
-## Example
+## Example 
+
+Latex input
 http://23.251.135.48:12345/mathml/convert?latex=%5Csum_%7Bn%3D1%7D%5E%5Cinfty
+
+MathML input
+http://23.251.135.48:8888/mathml/convert?mathml=%3Cmath%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F1998%2FMath%2FMathML%22%3E%0A%20%20%3Cmstyle%20displaystyle%3D%22true%22%3E%0A%20%20%20%20%3Cmfrac%3E%0A%20%20%20%20%20%20%3Cmrow%3E%0A%20%20%20%20%20%20%20%20%3Cmi%3Ex%3C%2Fmi%3E%0A%20%20%20%20%20%20%3C%2Fmrow%3E%0A%20%20%20%20%20%20%3Cmrow%3E%0A%20%20%20%20%20%20%20%20%3Cmn%3E2%3C%2Fmn%3E%0A%20%20%20%20%20%20%3C%2Fmrow%3E%0A%20%20%20%20%3C%2Fmfrac%3E%0A%20%20%3C%2Fmstyle%3E%0A%3C%2Fmath%3E
+
 
 ## Get Json response
 
@@ -61,5 +67,4 @@ success | boolean | true on success
 mathML | string | mathML markup
 asciiMath | string | original ascii math
 cloudUrl | string | url to mathML stored in the cloud
-
 
