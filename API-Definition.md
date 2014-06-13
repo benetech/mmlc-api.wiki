@@ -70,7 +70,7 @@ svg | string | svg markup
 altText | string | alt text for mathML
 log | string | mathoid log
 success | boolean | true on success
-mathML | string | mathML markup
+mathML | string | MathML markup
 asciiMath | string | original ascii math
-cloudUrl | string | url to mathML stored in the cloud
-
+cloudUrl | string | URL to MathML stored in the cloud
+dataUri | string | base64 encoded PNG version of image
