@@ -41,10 +41,13 @@ MathML input
 
 http://23.251.135.48:12345/mathml/convert?mathml=%3Cmath%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F1998%2FMath%2FMathML%22%3E%0A%20%20%3Cmstyle%20displaystyle%3D%22true%22%3E%0A%20%20%20%20%3Cmfrac%3E%0A%20%20%20%20%20%20%3Cmrow%3E%0A%20%20%20%20%20%20%20%20%3Cmi%3Ex%3C%2Fmi%3E%0A%20%20%20%20%20%20%3C%2Fmrow%3E%0A%20%20%20%20%20%20%3Cmrow%3E%0A%20%20%20%20%20%20%20%20%3Cmn%3E2%3C%2Fmn%3E%0A%20%20%20%20%20%20%3C%2Fmrow%3E%0A%20%20%20%20%3C%2Fmfrac%3E%0A%20%20%3C%2Fmstyle%3E%0A%3C%2Fmath%3E
 
+## Get HTML response
 
-## Get Json response
+`GET http://23.251.135.48:12345/mathml/:id`
 
-`GET http://23.251.135.48:8888/mathml/:id`
+## Get JSON response
+
+`GET http://23.251.135.48:12345/mathml/:id?json`
 
 ### Parameters
 
