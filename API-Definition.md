@@ -28,7 +28,7 @@ Parameter | Required?  | Data type
 asciiMath | no | string
 mathml | no | string
 latex | no | string
-mathType | yes | string
+mathType | yes | string (AsciiMath, MathML or TeX)
 
 ## Response
 
