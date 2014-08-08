@@ -28,7 +28,12 @@ Parameter | Required?  | Data type
 asciiMath | no | string
 mathml | no | string
 latex | no | string
-mathType | yes | string (AsciiMath, MathML or TeX)
+mathType | yes | string 
+
+mathType values currently supported:
+* AsciiMath 
+* MathML 
+* TeX
 
 ## Response
 
