@@ -1,4 +1,4 @@
-# Base Path: TBD
+# Base Path: http://mathml-cloud.cloudapp.net/
 
 # Documentation
 
@@ -11,9 +11,7 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 * MathML Cloud URL
 * SVG 
 * PNG 
-
-Coming soon:
-* Alt Text 
+* Text Description
 
 # Resource Descriptions
 
@@ -74,7 +72,7 @@ JSON [MathML Conversions](#HMathML Conversions)
 | Name | Type | Description
 ----|------|----
 svg | string | svg markup 
-altText | string | alt text for mathML
+description | string | alt text for mathML
 mathML | string | MathML markup
 asciiMath | string | original ascii math
 cloudUrl | string | URL to MathML stored in the cloud
