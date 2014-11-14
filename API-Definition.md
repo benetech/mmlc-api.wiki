@@ -68,11 +68,11 @@ Parameter | Required?  | Data type
 id | integer | id of equation
 math | string | original math  
 mathType | enum | type of original math
-components | array | requested components
+components | array of [components](#component) | requested components
 createdAt | timestamp | time and date equation was created
 updatedAt | timestamp | time and date equation was updated
 
-## Components 
+## Component
 
 | Name | Type | Description
 ----|------|----
