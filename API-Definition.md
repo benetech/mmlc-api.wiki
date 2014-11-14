@@ -59,6 +59,22 @@ Parameter | Required?  | Data type
 
 [Equation as JSON](#equation)
 
+## Submit feedback for equation
+
+'GET http://mathml-cloud.cloudapp.net/feedback/create'
+
+### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+equation | yes | integer
+comments | yes | string
+components | no | integer or array or integers
+
+## Response
+
+[Feedback as JSON](#feedback)
+
 # Data Types
 
 ## Equation
@@ -81,3 +97,13 @@ format | enum | 'svg', 'png', 'description', or 'mml'
 source | string | source code of component
 createdAt | timestamp | time and date component was created
 updatedAt | timestamp | time and date component was updated
+
+## Feedback
+| Name | Type | Description
+----|------|----
+id | integer | id of feedback
+comments | string | feedback
+equation | integer | equation ID
+components | array | array of [components](#component)
+createdAt | timestamp | date feedback was created
+updatedAt | timestamp | date feedback was updated
