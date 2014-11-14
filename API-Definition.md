@@ -57,7 +57,7 @@ Parameter | Required?  | Data type
 
 ## Response
 
-JSON [MathML Conversions]
+[Equation as JSON](#Equation)
 
 # Data Types
 
