@@ -61,7 +61,7 @@ Parameter | Required?  | Data type
 
 ## Submit feedback for equation
 
-'POST http://mathml-cloud.cloudapp.net/feedback'
+`POST http://mathml-cloud.cloudapp.net/feedback`
 
 ### Parameters
 
