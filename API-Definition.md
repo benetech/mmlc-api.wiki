@@ -57,7 +57,7 @@ Parameter | Required?  | Data type
 
 ## Response
 
-[Equation as JSON](#Equation)
+[Equation as JSON](#equation)
 
 # Data Types
 
