@@ -9,11 +9,11 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 / is an interactive form with three options.
 
 1. Input a single equation as latex, ascii math, or mathml and receive:
-* MathML 
-* MathML Cloud URL
-* SVG 
-* PNG 
-* Text Description
+** MathML 
+** MathML Cloud URL
+** SVG 
+** PNG 
+** Text Description
 After generating the components, there is also the option to submit feedback.
 2. Input a single equation as latex, ascii math, or mathml and download an accessible SVG file.
 3. Upload an HTML5 file that contains multiple equations and download a new file with all equations replaced with embedded accessible SVGs.
