@@ -28,7 +28,7 @@ After generating the components, there is also the option to submit feedback.
 Parameter | Required?  | Data type
 ----|------|----
 math | yes | string
-mathType | yes | enum ('AsciiMath', 'MathML', 'LaTeX')
+mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 svg | no | boolean
 png | no | boolean
 mml | no | boolean
@@ -56,17 +56,26 @@ Parameter | Required?  | Data type
 
 ## Response
 
-JSON [MathML Conversions](#HMathML Conversions)
+JSON [MathML Conversions]
 
 # Data Types
 
-## MathML Conversions
+## Equation
 
 | Name | Type | Description
 ----|------|----
-svg | string | svg markup 
-description | string | alt text for mathML
-mathML | string | MathML markup
-asciiMath | string | original ascii math
-cloudUrl | string | URL to MathML stored in the cloud
-png | string | base64 encoded PNG version of image
+id | integer | id of equation
+math | string | original math  
+mathType | enum | type of original math
+components | array | requested components
+createdAt | timestamp | time and date equation was created
+updatedAt | timestamp | time and date equation was updated
+
+## Components 
+
+| Name | Type | Description
+id | integer | id of component
+format | enum | 'svg', 'png', 'description', or 'mml'
+source | string | source code of component
+createdAt | timestamp | time and date component was created
+updatedAt | timestamp | time and date component was updated
