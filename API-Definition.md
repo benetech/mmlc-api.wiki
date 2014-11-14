@@ -69,7 +69,7 @@ Parameter | Required?  | Data type
 ----|------|----
 equation | yes | integer
 comments | yes | string
-components | no | integer or array or integers
+components | no | integer or array of integers
 
 ## Response
 
