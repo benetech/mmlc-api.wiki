@@ -22,7 +22,7 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 
 ## Request conversion of mathML/Latex/asciiMath
 
-`GET http://mathml-cloud.cloudapp.net/equation/convert`
+`POST http://mathml-cloud.cloudapp.net/equation`
 
 ### Parameters
 
@@ -43,7 +43,7 @@ description | no | boolean
 
 Ascii input
 
-http://mathml-cloud.cloudapp.net/equation/convert?math=a*b&mathType=AsciiMath&downloadOption=true&svg=true&mml=mathml&png=true&description=true
+http://mathml-cloud.cloudapp.net/equation?math=a*b&mathType=AsciiMath&downloadOption=true&svg=true&mml=mathml&png=true&description=true
 
 ## Get converted equation as JSON
 
@@ -61,7 +61,7 @@ Parameter | Required?  | Data type
 
 ## Submit feedback for equation
 
-'GET http://mathml-cloud.cloudapp.net/feedback/create'
+'POST http://mathml-cloud.cloudapp.net/feedback'
 
 ### Parameters
 
