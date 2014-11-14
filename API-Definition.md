@@ -36,7 +36,7 @@ description | no | boolean
 
 ## Response
 
-JSON [MathML Conversions](#MathML Conversions)
+JSON [MathML Conversions](#HMathML Conversions)
 
 ## Example 
 
