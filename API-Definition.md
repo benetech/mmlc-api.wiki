@@ -43,7 +43,7 @@ description | no | boolean
 
 Ascii input
 
-http://mathml-cloud.cloudapp.net/equation?math=a*b&mathType=AsciiMath&downloadOption=true&svg=true&mml=mathml&png=true&description=true
+http://mathml-cloud.cloudapp.net/equation?math=a*b&mathType=AsciiMath&svg=true&mml=mathml&png=true&description=true
 
 ## Get converted equation as JSON
 
