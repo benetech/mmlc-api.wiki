@@ -75,6 +75,7 @@ updatedAt | timestamp | time and date equation was updated
 ## Components 
 
 | Name | Type | Description
+----|------|----
 id | integer | id of component
 format | enum | 'svg', 'png', 'description', or 'mml'
 source | string | source code of component
