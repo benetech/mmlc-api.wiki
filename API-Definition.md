@@ -120,5 +120,5 @@ id | integer | id of feedback
 comments | string | feedback
 equation | integer | equation ID
 components | array | array of [components](#component)
-createdAt | timestamp | date feedback was created
-updatedAt | timestamp | date feedback was updated
+createdAt | timestamp | time and date feedback was created
+updatedAt | timestamp | time and date feedback was updated
