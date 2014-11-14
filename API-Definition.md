@@ -75,6 +75,21 @@ components | no | integer or array of integers
 
 [Feedback as JSON](#feedback)
 
+## Download equation as SVG
+
+`POST http://mathml-cloud.cloudapp.net/equation/svg`
+
+### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+math | yes | string
+mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
+
+## Response
+
+Accessible SVG file
+
 # Data Types
 
 ## Equation
