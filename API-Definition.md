@@ -37,7 +37,7 @@ description | no | boolean
 
 ## Response
 
-JSON [MathML Conversions](#HMathML Conversions)
+[Equation as JSON](#equation)
 
 ## Example 
 
@@ -45,7 +45,7 @@ Ascii input
 
 http://mathml-cloud.cloudapp.net/equation/convert?math=a*b&mathType=AsciiMath&downloadOption=true&svg=true&mml=mathml&png=true&description=true
 
-## Get JSON response
+## Get converted equation as JSON
 
 `GET http://mathml-cloud.cloudapp.net/equation/:id`
 
