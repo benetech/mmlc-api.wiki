@@ -59,6 +59,19 @@ Parameter | Required?  | Data type
 
 [Equation as JSON](#equation)
 
+## Submit HTML5 Snippet for conversion of all equations. 
+
+'POST http://mathml-cloud.cloudapp.net/html5'
+
+Parameter | Required?  | Data type
+----|------|----
+outputFormat | yes | string ('svg', 'png', 'description', 'mml')
+html5 | yes | file
+
+## Response
+
+[HTML5 as JSON](#html5)
+
 ## Submit feedback for equation
 
 `POST http://mathml-cloud.cloudapp.net/feedback`
@@ -96,10 +109,22 @@ Accessible SVG file
 
 | Name | Type | Description
 ----|------|----
-id | integer | id of equation
+id | string | id of equation
 math | string | original math  
 mathType | enum | type of original math
 components | array of [components](#component) | requested components
+createdAt | timestamp | time and date equation was created
+updatedAt | timestamp | time and date equation was updated
+
+## Html5
+
+| Name | Type | Description
+----|------|----
+id | string | id of html5
+outputFormat | enum | format input math should be replaced by (svg, png, description, or mml)
+source | string | source html
+output | string | output html
+equations | array of [equations](#equation) | report of all equations converted
 createdAt | timestamp | time and date equation was created
 updatedAt | timestamp | time and date equation was updated
 
