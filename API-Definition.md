@@ -60,7 +60,7 @@ Parameter | Required?  | Data type
 [Equation as JSON](#equation)
 
 ## Submit HTML5 Snippet for conversion of all equations. 
-Upload an HTML5 snippet and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [Get HTML5 as JSON] until status is 'completed.' The converted HTML5 will be available for download at that point.
+Upload an HTML5 snippet and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [Get HTML5 as JSON](#get-html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
 `POST http://mathml-cloud.cloudapp.net/html5`
 
