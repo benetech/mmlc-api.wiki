@@ -62,7 +62,7 @@ Parameter | Required?  | Data type
 ## Submit HTML5 Snippet for conversion of all equations. 
 Upload an HTML5 snippet and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. 
 
-'POST http://mathml-cloud.cloudapp.net/html5'
+`POST http://mathml-cloud.cloudapp.net/html5`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -75,7 +75,7 @@ html5 | yes | file
 
 ## Get HTML5 as JSON
 
-'GET http://mathml-cloud.cloudapp.net/html5/:id'
+`GET http://mathml-cloud.cloudapp.net/html5/:id`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -87,7 +87,7 @@ id | yes | string
 
 ## Download converted HTML5
 
-'GET http://mathml-cloud.cloudapp.net/html5/download/:id'
+`GET http://mathml-cloud.cloudapp.net/html5/download/:id`
 
 Parameter | Required?  | Data type
 ----|------|----
