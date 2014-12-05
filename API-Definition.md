@@ -121,6 +121,7 @@ updatedAt | timestamp | time and date equation was updated
 | Name | Type | Description
 ----|------|----
 id | string | id of html5
+status | enum | status of conversion ('accepted', 'processing', 'completed', 'failed')
 outputFormat | enum | format input math should be replaced by (svg, png, description, or mml)
 source | string | source html
 output | string | output html
