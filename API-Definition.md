@@ -129,6 +129,26 @@ mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 
 Accessible SVG file
 
+## Download component
+
+`GET http://mathml-cloud.cloudapp.net/component/:id`
+
+Parameter | Required?  | Data type
+----|------|----
+id | yes | string 
+
+## Response
+
+Component as a file or a string. 
+
+Format | Response Type
+----|------
+svg | file
+mml | file
+png | <img /> element with alt text
+description | string
+
+
 # Data Types
 
 ## Equation
