@@ -145,7 +145,7 @@ Format | Response Type
 ----|------
 svg | file
 mml | file
-png | <img /> element with alt text
+png | `<img />` element with alt text
 description | string
 
 
