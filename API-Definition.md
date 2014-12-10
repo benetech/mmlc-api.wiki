@@ -43,7 +43,7 @@ description | no | boolean
 
 Ascii input
 
-http://mathml-cloud.cloudapp.net/equation?math=a*b&mathType=AsciiMath&svg=true&mml=mathml&png=true&description=true
+http://mathml-cloud.cloudapp.net/equation?math=a*b&mathType=AsciiMath&svg=true&mml=true&png=true&description=true
 
 ## Get converted equation as JSON
 
@@ -85,14 +85,25 @@ id | yes | string
 
 [HTML5 as JSON](#html5)
 
-## Download converted HTML5
+## HTML5 source file
 
-`GET http://mathml-cloud.cloudapp.net/html5/download/:id`
+`GET http://mathml-cloud.cloudapp.net/html5/:id/source`
 
 Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
-source | no | boolean
+
+## Response
+
+Original HTML5 file.
+
+## HTML5 output file
+
+`GET http://mathml-cloud.cloudapp.net/html5/:id/output`
+
+Parameter | Required?  | Data type
+----|------|----
+id | yes | string 
 
 ## Response
 
