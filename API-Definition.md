@@ -39,7 +39,7 @@ description | no | boolean
 
 [Equation as JSON](#equation)
 
-## Example 
+## Convert Math Example 
 
 Ascii input
 
