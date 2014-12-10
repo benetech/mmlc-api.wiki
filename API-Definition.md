@@ -87,7 +87,7 @@ html5 | yes | file
 
 ## Example HTML5 Upload
 
-    curl -X POST -d "math=a*b" -d "mathType=AsciiMath" -d "svg=true" -d "png=true" -d "description=true" http://mathml-cloud.cloudapp.net/equation
+    curl -F "outputFormat=svg" -F "html5=@asciimath.html" http://mathml-cloud.cloudapp.net/html5
 
 ## Get HTML5 as JSON
 
