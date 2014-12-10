@@ -1,1 +1,0 @@
-[HTML5 as JSON](#html5)
