@@ -110,7 +110,7 @@ mml | file
 png | `<img />` element with alt text
 description | string
 
-#### Convert equations in HTML5
+### Convert equations in HTML5
 Upload an HTML5 file and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
 `POST http://mathml-cloud.cloudapp.net/html5`
