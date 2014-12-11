@@ -10,8 +10,8 @@
   * [HTML5 source file](#user-content-html5-source-file)
   * [HTML5 output file](#user-content-html5-output-file)
   * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
-  * [Convert mathML/Latex/asciiMath to SVG file](#user-content-convert-equation-to-svg-file)
-  * [
+  * [Convert mathML/Latex/asciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
+  * [Component](
 
 # Base Path: http://mathml-cloud.cloudapp.net/
 
@@ -85,6 +85,25 @@ Parameter | Required?  | Data type
 Response:
 
     {"components":[{"format":"png","source":"<img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAPCAYAAACInr1QAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAEZ0FNQQAAsY58+1GTAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAchJREFUeNrF1U8oBFEcB/DdQQ4OJAc2ilZW60/sgZWD/DtQoqQoiYtSDpycSEpSkouDi4twkOTfRUKhcFC2SImSf0Wtgy1sS76vvlOv1zBbpubVpzc782bf7735zW+cDnvaELghCT7gFMblAbE2BZYPxZANF7CmDoixKbAlWIc+uOQOhuUBmsO+1sj+GULqRTsDa2B/Z3TR6FGKhByBXiiBB+iCQ4sDm4Q3uIYeqIItiBgF5oU98POGWujktsfBrkVBpcIgj11wC6XQDTPwrSk7tQkJUA0tXEUivDJJrWpt7K+ggHMFIBcm1HKxCJkMLsBzddxVkQerJpN5+doHuaDQH2NbpXqmj/tknycnfxHz6QvmpD/wQTy8mEwk2hSLpqhPoyZjc/g2bkjnXOzDcmDNkAxPys5ksD+I4vH0wxFsw5hJmRBpcyOdS4c0Hs8bVf5HfiL0Jh7tO8zCCpzB8C8TnkNZFAuokeqX3tohixuzoNaxiFJ9fQzsHlKgAo4tSPwQF68pNc0JTWodE8ldzsTzQIf0mRA3FHLnBiwITJSGSs7lZgr4+WbuqIEF+ag8zCsR0DRXpge3L9/4jybmWuZivfxdDyfyoB/Vm2BjyGQdPgAAAABJRU5ErkJggg==\" alt=\"a dot b\" />","equation":"5488dbf432d2e2e1286d580b","createdAt":"2014-12-10T23:49:16.246Z","updatedAt":"2014-12-10T23:49:16.246Z","id":"5488dbfc32d2e2e1286d580c"},{"format":"description","source":"a dot b","equation":"5488dbf432d2e2e1286d580b","createdAt":"2014-12-10T23:49:16.247Z","updatedAt":"2014-12-10T23:49:16.247Z","id":"5488dbfc32d2e2e1286d580d"}],"math":"a*b","mathType":"AsciiMath","createdAt":"2014-12-10T23:49:08.648Z","updatedAt":"2014-12-10T23:49:08.649Z","id":"5488dbf432d2e2e1286d580b"}
+
+## Download component
+
+`GET http://mathml-cloud.cloudapp.net/component/:id`
+
+Parameter | Required?  | Data type
+----|------|----
+id | yes | string 
+
+## Response
+
+Component as a file or a string. 
+
+Format | Response Type
+----|------
+svg | file
+mml | file
+png | `<img />` element with alt text
+description | string
 
 ## Convert equations in HTML5
 Upload an HTML5 file and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
@@ -171,24 +190,7 @@ mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 
 Accessible SVG file
 
-## Download component
 
-`GET http://mathml-cloud.cloudapp.net/component/:id`
-
-Parameter | Required?  | Data type
-----|------|----
-id | yes | string 
-
-## Response
-
-Component as a file or a string. 
-
-Format | Response Type
-----|------
-svg | file
-mml | file
-png | `<img />` element with alt text
-description | string
 
 
 # Data Types
