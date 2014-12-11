@@ -10,6 +10,8 @@
   * [HTML5 source file](#user-content-html5-source-file)
   * [HTML5 output file](#user-content-html5-output-file)
   * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
+  * [Convert mathML/Latex/asciiMath to SVG file](#user-content-convert-equation-to-svg-file)
+  * [
 
 # Base Path: http://mathml-cloud.cloudapp.net/
 
@@ -154,7 +156,7 @@ components | no | integer or array of integers
 
 [Feedback as JSON](#feedback)
 
-## Convert equation to SVG file.
+## Convert mathML/Latex/asciiMath to SVG file
 
 `POST http://mathml-cloud.cloudapp.net/equation/svg`
 
