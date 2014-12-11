@@ -121,7 +121,7 @@ Format | Response Type
 ----|------
 svg | file
 mml | file
-png | `<img />` element with alt text
+png | string (`<img />` with alt text)
 description | string
 
 ***
