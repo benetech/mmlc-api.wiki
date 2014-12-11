@@ -158,6 +158,8 @@ id | yes | string
 
 [HTML5 as JSON](#html5)
 
+***
+
 ### Download HTML5 source file
 
 `GET http://mathml-cloud.cloudapp.net/html5/:id/source`
@@ -170,6 +172,8 @@ id | yes | string
 
 Original HTML5 file.
 
+***
+
 ### Download HTML5 output file
 
 `GET http://mathml-cloud.cloudapp.net/html5/:id/output`
@@ -181,6 +185,8 @@ id | yes | string
 #### Response
 
 HTML5 file with all equations replaced with selected output format.
+
+***
 
 ### Submit feedback for equation
 
@@ -198,6 +204,8 @@ components | no | integer or array of integers
 
 [Feedback as JSON](#feedback)
 
+***
+
 ### Convert mathML/Latex/asciiMath to SVG file
 
 `POST http://mathml-cloud.cloudapp.net/equation/svg`
@@ -212,6 +220,8 @@ mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 #### Response
 
 Accessible SVG file
+
+***
 
 ## Data Types
 
