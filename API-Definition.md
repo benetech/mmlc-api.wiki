@@ -3,13 +3,13 @@
 * [Documentation](#documentation)
 * [Conversion Form](#user-content-conversion-form)
 * [Resource Descriptions](#resource-descriptions)
-** [Convert mathML/Latex/asciiMath](#user-content-convert-mathmllatexasciimath)
-** [Equation as JSON](#user-content-equation-as-json)
-** [Convert equations in HTML5](#user-content-convert-equations-in-html5)
-** [HTML5 as JSON](#user-content-get-html5-as-json)
-** [HTML5 source file](#user-content-html5-source-file)
-** [HTML5 output file](#user-content-html5-output-file)
-** [Submit feedback for equation](#user-content-submit-feedback-for-equation)
+  * [Convert mathML/Latex/asciiMath](#user-content-convert-mathmllatexasciimath)
+  * [Equation as JSON](#user-content-equation-as-json)
+  * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
+  * [HTML5 as JSON](#user-content-get-html5-as-json)
+  * [HTML5 source file](#user-content-html5-source-file)
+  * [HTML5 output file](#user-content-html5-output-file)
+  * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
 
 # Base Path: http://mathml-cloud.cloudapp.net/
 
@@ -154,7 +154,7 @@ components | no | integer or array of integers
 
 [Feedback as JSON](#feedback)
 
-## Download equation as SVG
+## Convert equation to SVG file.
 
 `POST http://mathml-cloud.cloudapp.net/equation/svg`
 
