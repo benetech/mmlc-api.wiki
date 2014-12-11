@@ -1,3 +1,16 @@
+## Table of Contents
+* [Base Path](#user-content-base-path-httpmathml-cloudcloudappnet)
+* [Documentation](#documentation)
+* [Conversion Form](#user-content-conversion-form)
+* [Resource Descriptions](#resource-descriptions)
+** [Convert mathML/Latex/asciiMath](#user-content-convert-mathmllatexasciimath)
+** [Equation as JSON](#user-content-equation-as-json)
+** [Convert equations in HTML5](#user-content-convert-equations-in-html5)
+** [HTML5 as JSON](#user-content-get-html5-as-json)
+** [HTML5 source file](#user-content-html5-source-file)
+** [HTML5 output file](#user-content-html5-output-file)
+** [Submit feedback for equation](#user-content-submit-feedback-for-equation)
+
 # Base Path: http://mathml-cloud.cloudapp.net/
 
 # Documentation
@@ -89,7 +102,7 @@ html5 | yes | file
 
     curl -F "outputFormat=svg" -F "html5=@asciimath.html" http://mathml-cloud.cloudapp.net/html5
 
-## Get HTML5 as JSON
+## HTML5 as JSON
 
 `GET http://mathml-cloud.cloudapp.net/html5/:id`
 
