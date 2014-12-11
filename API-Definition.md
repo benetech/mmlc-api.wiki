@@ -133,7 +133,7 @@ Upload an HTML5 file and all mathml, latex, and ascii math equations embedded in
 
 Parameter | Required?  | Data type
 ----|------|----
-outputFormat | yes | string ('svg', 'png', 'description', 'mml')
+outputFormat | yes | enum ('svg', 'png', 'description', 'mml')
 html5 | yes | file
 
 #### Response
