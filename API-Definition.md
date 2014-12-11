@@ -18,13 +18,13 @@
   * [Component](#user-content-component)
   * [Feedback](#user-content-feedback)
   
-# Base Path: http://mathml-cloud.cloudapp.net/
+## Base Path: http://mathml-cloud.cloudapp.net/
 
-# Documentation
+## Documentation
 
 See https://wiki.benetech.org/display/MATH/Home for full documentation.
 
-# Conversion form
+## Conversion form
 
 / is an interactive form with three options.
 
@@ -38,13 +38,13 @@ See https://wiki.benetech.org/display/MATH/Home for full documentation.
 2. Input a single equation as latex, ascii math, or mathml and download an accessible SVG file.
 3. Upload an HTML5 file that contains multiple equations and download a new file with all equations replaced with embedded accessible SVGs.
 
-# Resource Descriptions
+## Resource Descriptions
 
-## Convert mathML/Latex/asciiMath
+### Convert mathML/Latex/asciiMath
 
 `POST http://mathml-cloud.cloudapp.net/equation`
 
-### Parameters
+#### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -55,11 +55,11 @@ png | no | boolean
 mml | no | boolean
 description | no | boolean
 
-## Response
+### Response
 
 [Equation as JSON](#equation)
 
-## Convert Math Example 
+### Convert Math Example 
 
 Ascii input
 
@@ -69,21 +69,21 @@ JSON Response:
 
     {"components":[{"format":"png","source":"<img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAPCAYAAACInr1QAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAEZ0FNQQAAsY58+1GTAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAchJREFUeNrF1U8oBFEcB/DdQQ4OJAc2ilZW60/sgZWD/DtQoqQoiYtSDpycSEpSkouDi4twkOTfRUKhcFC2SImSf0Wtgy1sS76vvlOv1zBbpubVpzc782bf7735zW+cDnvaELghCT7gFMblAbE2BZYPxZANF7CmDoixKbAlWIc+uOQOhuUBmsO+1sj+GULqRTsDa2B/Z3TR6FGKhByBXiiBB+iCQ4sDm4Q3uIYeqIItiBgF5oU98POGWujktsfBrkVBpcIgj11wC6XQDTPwrSk7tQkJUA0tXEUivDJJrWpt7K+ggHMFIBcm1HKxCJkMLsBzddxVkQerJpN5+doHuaDQH2NbpXqmj/tknycnfxHz6QvmpD/wQTy8mEwk2hSLpqhPoyZjc/g2bkjnXOzDcmDNkAxPys5ksD+I4vH0wxFsw5hJmRBpcyOdS4c0Hs8bVf5HfiL0Jh7tO8zCCpzB8C8TnkNZFAuokeqX3tohixuzoNaxiFJ9fQzsHlKgAo4tSPwQF68pNc0JTWodE8ldzsTzQIf0mRA3FHLnBiwITJSGSs7lZgr4+WbuqIEF+ag8zCsR0DRXpge3L9/4jybmWuZivfxdDyfyoB/Vm2BjyGQdPgAAAABJRU5ErkJggg==\" alt=\"a dot b\" />","equation":"5488dbf432d2e2e1286d580b","createdAt":"2014-12-10T23:49:16.246Z","updatedAt":"2014-12-10T23:49:16.246Z","id":"5488dbfc32d2e2e1286d580c"},{"format":"description","source":"a dot b","equation":"5488dbf432d2e2e1286d580b","createdAt":"2014-12-10T23:49:16.247Z","updatedAt":"2014-12-10T23:49:16.247Z","id":"5488dbfc32d2e2e1286d580d"}],"math":"a*b","mathType":"AsciiMath","createdAt":"2014-12-10T23:49:08.648Z","updatedAt":"2014-12-10T23:49:08.649Z","id":"5488dbf432d2e2e1286d580b","cloudUrl":"http://mathml-cloud.cloudapp.net/equation/5488dbf432d2e2e1286d580b"}
 
-## Get Equation as JSON
+### Get Equation as JSON
 
 `GET http://mathml-cloud.cloudapp.net/equation/:id`
 
-### Parameters
+#### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
 :id | yes | string
 
-## Response
+### Response
 
 [Equation as JSON](#equation)
 
-## Equation as JSON Example
+### Equation as JSON Example
 
     curl http://mathml-cloud.cloudapp.net/equation/5488dbf432d2e2e1286d580b
 
@@ -91,7 +91,7 @@ Response:
 
     {"components":[{"format":"png","source":"<img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAPCAYAAACInr1QAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAEZ0FNQQAAsY58+1GTAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAchJREFUeNrF1U8oBFEcB/DdQQ4OJAc2ilZW60/sgZWD/DtQoqQoiYtSDpycSEpSkouDi4twkOTfRUKhcFC2SImSf0Wtgy1sS76vvlOv1zBbpubVpzc782bf7735zW+cDnvaELghCT7gFMblAbE2BZYPxZANF7CmDoixKbAlWIc+uOQOhuUBmsO+1sj+GULqRTsDa2B/Z3TR6FGKhByBXiiBB+iCQ4sDm4Q3uIYeqIItiBgF5oU98POGWujktsfBrkVBpcIgj11wC6XQDTPwrSk7tQkJUA0tXEUivDJJrWpt7K+ggHMFIBcm1HKxCJkMLsBzddxVkQerJpN5+doHuaDQH2NbpXqmj/tknycnfxHz6QvmpD/wQTy8mEwk2hSLpqhPoyZjc/g2bkjnXOzDcmDNkAxPys5ksD+I4vH0wxFsw5hJmRBpcyOdS4c0Hs8bVf5HfiL0Jh7tO8zCCpzB8C8TnkNZFAuokeqX3tohixuzoNaxiFJ9fQzsHlKgAo4tSPwQF68pNc0JTWodE8ldzsTzQIf0mRA3FHLnBiwITJSGSs7lZgr4+WbuqIEF+ag8zCsR0DRXpge3L9/4jybmWuZivfxdDyfyoB/Vm2BjyGQdPgAAAABJRU5ErkJggg==\" alt=\"a dot b\" />","equation":"5488dbf432d2e2e1286d580b","createdAt":"2014-12-10T23:49:16.246Z","updatedAt":"2014-12-10T23:49:16.246Z","id":"5488dbfc32d2e2e1286d580c"},{"format":"description","source":"a dot b","equation":"5488dbf432d2e2e1286d580b","createdAt":"2014-12-10T23:49:16.247Z","updatedAt":"2014-12-10T23:49:16.247Z","id":"5488dbfc32d2e2e1286d580d"}],"math":"a*b","mathType":"AsciiMath","createdAt":"2014-12-10T23:49:08.648Z","updatedAt":"2014-12-10T23:49:08.649Z","id":"5488dbf432d2e2e1286d580b"}
 
-## Download component
+### Download component
 
 `GET http://mathml-cloud.cloudapp.net/component/:id`
 
@@ -99,7 +99,7 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-## Response
+### Response
 
 Component as a file or a string. 
 
@@ -110,7 +110,7 @@ mml | file
 png | `<img />` element with alt text
 description | string
 
-## Convert equations in HTML5
+### Convert equations in HTML5
 Upload an HTML5 file and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
 `POST http://mathml-cloud.cloudapp.net/html5`
@@ -120,15 +120,15 @@ Parameter | Required?  | Data type
 outputFormat | yes | string ('svg', 'png', 'description', 'mml')
 html5 | yes | file
 
-## Response
+### Response
 
 202 Accepted [HTML5 as JSON](#html5)
 
-## Example HTML5 Upload
+### Example HTML5 Upload
 
     curl -F "outputFormat=svg" -F "html5=@asciimath.html" http://mathml-cloud.cloudapp.net/html5
 
-## HTML5 as JSON
+### Get HTML5 as JSON
 
 `GET http://mathml-cloud.cloudapp.net/html5/:id`
 
@@ -136,11 +136,11 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-## Response
+### Response
 
 [HTML5 as JSON](#html5)
 
-## HTML5 source file
+### Download HTML5 source file
 
 `GET http://mathml-cloud.cloudapp.net/html5/:id/source`
 
@@ -148,11 +148,11 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-## Response
+### Response
 
 Original HTML5 file.
 
-## HTML5 output file
+### Download HTML5 output file
 
 `GET http://mathml-cloud.cloudapp.net/html5/:id/output`
 
@@ -160,15 +160,15 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-## Response
+### Response
 
 HTML5 file with all equations replaced with selected output format.
 
-## Submit feedback for equation
+### Submit feedback for equation
 
 `POST http://mathml-cloud.cloudapp.net/feedback`
 
-### Parameters
+#### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -176,22 +176,22 @@ equation | yes | integer
 comments | yes | string
 components | no | integer or array of integers
 
-## Response
+### Response
 
 [Feedback as JSON](#feedback)
 
-## Convert mathML/Latex/asciiMath to SVG file
+### Convert mathML/Latex/asciiMath to SVG file
 
 `POST http://mathml-cloud.cloudapp.net/equation/svg`
 
-### Parameters
+#### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
 math | yes | string
 mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 
-## Response
+### Response
 
 Accessible SVG file
 
