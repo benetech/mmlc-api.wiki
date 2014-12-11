@@ -5,14 +5,19 @@
 * [Resource Descriptions](#resource-descriptions)
   * [Convert mathML/Latex/asciiMath](#user-content-convert-mathmllatexasciimath)
   * [Equation as JSON](#user-content-equation-as-json)
+  * [Download component](#user-content-download-component)
   * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
   * [HTML5 as JSON](#user-content-get-html5-as-json)
   * [HTML5 source file](#user-content-html5-source-file)
   * [HTML5 output file](#user-content-html5-output-file)
   * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
   * [Convert mathML/Latex/asciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
-  * [Component](
-
+* [Data Types](#data-types)
+  * [Equation](#user-content-equation)
+  * [HTML5](#user-content-html5)
+  * [Component](#user-content-component)
+  * [Feedback](#user-content-feedback)
+  
 # Base Path: http://mathml-cloud.cloudapp.net/
 
 # Documentation
