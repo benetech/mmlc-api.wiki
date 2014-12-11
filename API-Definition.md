@@ -55,11 +55,11 @@ png | no | boolean
 mml | no | boolean
 description | no | boolean
 
-### Response
+#### Response
 
 [Equation as JSON](#equation)
 
-### Convert Math Example 
+#### Convert Math Example 
 
 Ascii input
 
@@ -79,11 +79,11 @@ Parameter | Required?  | Data type
 ----|------|----
 :id | yes | string
 
-### Response
+#### Response
 
 [Equation as JSON](#equation)
 
-### Equation as JSON Example
+#### Equation as JSON Example
 
     curl http://mathml-cloud.cloudapp.net/equation/5488dbf432d2e2e1286d580b
 
@@ -99,7 +99,7 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-### Response
+#### Response
 
 Component as a file or a string. 
 
@@ -110,7 +110,7 @@ mml | file
 png | `<img />` element with alt text
 description | string
 
-### Convert equations in HTML5
+#### Convert equations in HTML5
 Upload an HTML5 file and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
 `POST http://mathml-cloud.cloudapp.net/html5`
@@ -120,11 +120,11 @@ Parameter | Required?  | Data type
 outputFormat | yes | string ('svg', 'png', 'description', 'mml')
 html5 | yes | file
 
-### Response
+#### Response
 
 202 Accepted [HTML5 as JSON](#html5)
 
-### Example HTML5 Upload
+#### Example HTML5 Upload
 
     curl -F "outputFormat=svg" -F "html5=@asciimath.html" http://mathml-cloud.cloudapp.net/html5
 
@@ -136,7 +136,7 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-### Response
+#### Response
 
 [HTML5 as JSON](#html5)
 
@@ -148,7 +148,7 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-### Response
+#### Response
 
 Original HTML5 file.
 
@@ -160,7 +160,7 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-### Response
+#### Response
 
 HTML5 file with all equations replaced with selected output format.
 
@@ -176,7 +176,7 @@ equation | yes | integer
 comments | yes | string
 components | no | integer or array of integers
 
-### Response
+#### Response
 
 [Feedback as JSON](#feedback)
 
@@ -191,16 +191,13 @@ Parameter | Required?  | Data type
 math | yes | string
 mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 
-### Response
+#### Response
 
 Accessible SVG file
 
+## Data Types
 
-
-
-# Data Types
-
-## Equation
+### Equation
 
 | Name | Type | Description
 ----|------|----
@@ -211,7 +208,7 @@ components | array of [components](#component) | requested components
 createdAt | timestamp | time and date equation was created
 updatedAt | timestamp | time and date equation was updated
 
-## Html5
+### Html5
 
 | Name | Type | Description
 ----|------|----
@@ -224,7 +221,7 @@ equations | array of [equations](#equation) | report of all equations converted
 createdAt | timestamp | time and date equation was created
 updatedAt | timestamp | time and date equation was updated
 
-## Component
+### Component
 
 | Name | Type | Description
 ----|------|----
@@ -234,7 +231,7 @@ source | string | source code of component
 createdAt | timestamp | time and date component was created
 updatedAt | timestamp | time and date component was updated
 
-## Feedback
+### Feedback
 | Name | Type | Description
 ----|------|----
 id | integer | id of feedback
