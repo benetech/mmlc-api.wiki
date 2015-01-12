@@ -3,7 +3,7 @@
 * [Documentation](#documentation)
 * [Conversion Form](#user-content-conversion-form)
 * [Resource Descriptions](#resource-descriptions)
-  * [Convert mathML/Latex/asciiMath](#user-content-convert-mathmllatexasciimath)
+  * [Convert MathML/LaTeX/AsciiMath](#user-content-convert-mathmllatexasciimath)
   * [Get Equation as JSON](#user-content-get-equation-as-json)
   * [Download component](#user-content-download-component)
   * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
@@ -11,7 +11,7 @@
   * [Download HTML5 source file](#user-content-download-html5-source-file)
   * [Download HTML5 output file](#user-content-download-html5-output-file)
   * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
-  * [Convert mathML/Latex/asciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
+  * [Convert MathML/LaTeX/AsciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
 * [Data Types](#data-types)
   * [Equation](#user-content-equation)
   * [HTML5](#user-content-html5)
@@ -22,35 +22,36 @@
 
 ## Base Path 
 
-https://api.mathmlcloud.org/
+In the hosted version of the MathML Cloud API, the URLs begin with https://api.mathmlcloud.org/.
+
+If you are running the system in your own server environment, the URLs will begin with the hostname that you have defined. 
 
 ***
 
 ## Documentation
 
-See https://wiki.benetech.org/display/MATH/Home for full documentation.
+See https://wiki.benetech.org/display/MATH/Home for background on the goals and deliverables of the MathML Cloud project at Benetech.
 
 ***
 
-## Conversion form
+## Conversion Form
 
-/ is an interactive form with three options.
+The resource returned at the root URL, "/" is an interactive form with a few options.
 
-1. Input a single equation as latex, ascii math, or mathml and receive:
+1. Input a single equation as LaTeX, Ascii Math, or MathML and receive:
  * MathML 
  * MathML Cloud URL
  * SVG 
  * PNG 
  * Text Description
  * After generating the components, there is also the option to submit feedback.
-2. Input a single equation as latex, ascii math, or mathml and download an accessible SVG file.
-3. Upload an HTML5 file that contains multiple equations and download a new file with all equations replaced with embedded accessible SVGs.
+2. Upload an HTML5 file that contains multiple equations and download a new file with all equations replaced with embedded accessible images, formatted either as SVG, PNG or MathML.
 
 ***
 
 ## Resource Descriptions
 
-### Convert mathML/Latex/asciiMath
+### Convert MathML/LaTeX/AsciiMath
 
 `POST https://api.mathmlcloud.org/equation`
 
@@ -127,7 +128,7 @@ description | string
 ***
 
 ### Convert equations in HTML5
-Upload an HTML5 file and all mathml, latex, and ascii math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
+Upload an HTML5 file and all MathML, LaTeX, and Ascii Math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
 `POST https://api.mathmlcloud.org/html5`
 
@@ -206,7 +207,7 @@ components | no | integer or array of integers
 
 ***
 
-### Convert mathML/Latex/asciiMath to SVG file
+### Convert MathML/LaTeX/AsciiMath to SVG file
 
 `POST https://api.mathmlcloud.org/equation/svg`
 
