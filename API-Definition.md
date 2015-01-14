@@ -1,7 +1,5 @@
 ## Table of Contents
 * [Base Path](#user-content-base-path-httpmathml-cloudcloudappnet)
-* [Documentation](#documentation)
-* [Conversion Form](#user-content-conversion-form)
 * [Resource Descriptions](#resource-descriptions)
   * [Convert MathML/LaTeX/AsciiMath](#user-content-convert-mathmllatexasciimath)
   * [Get Equation as JSON](#user-content-get-equation-as-json)
@@ -25,27 +23,6 @@
 In the hosted version of the MathML Cloud API, the URLs begin with https://api.mathmlcloud.org/.
 
 If you are running the system in your own server environment, the URLs will begin with the hostname that you have defined. 
-
-***
-
-## Documentation
-
-See https://wiki.benetech.org/display/MATH/Home for background on the goals and deliverables of the MathML Cloud project at Benetech.
-
-***
-
-## Conversion Form
-
-The resource returned at the root URL, "/" is an interactive form with a few options.
-
-1. Input a single equation as LaTeX, Ascii Math, or MathML and receive:
- * MathML 
- * MathML Cloud URL
- * SVG 
- * PNG 
- * Text Description
- * After generating the components, there is also the option to submit feedback.
-2. Upload an HTML5 file that contains multiple equations and download a new file with all equations replaced with embedded accessible images, formatted either as SVG, PNG or MathML.
 
 ***
 
