@@ -10,7 +10,7 @@
 
 ## Admin Users
 
-The functions described here are available to any registered user with the "admin" role. _TODO: Need to describe the mechanics of assigning this role._
+The functions described here are available to any registered user with the "admin" role.
 
 Once logged in, an admin user will see an additional link the page heading, labeled "Admin". Clicking that will lead to a page with a number of administrative features.
 
@@ -44,4 +44,3 @@ The "HTML Uploads" tab provides a list of all files that anyone has uploaded, wi
 
 The "Users" tab provides a list of all users who have registered with the system, with their name and affiliation.
 
-_TODO: Should we have role information here as well?_
