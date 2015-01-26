@@ -1,15 +1,21 @@
 ## Table of Contents
 * [Base Path](#user-content-base-path-httpmathml-cloudcloudappnet)
 * [Resource Descriptions](#resource-descriptions)
-  * [Convert MathML/LaTeX/AsciiMath](#user-content-convert-mathmllatexasciimath)
-  * [Get Equation as JSON](#user-content-get-equation-as-json)
-  * [Download component](#user-content-download-component)
-  * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
-  * [Get HTML5 as JSON](#user-content-get-html5-as-json)
-  * [Download HTML5 source file](#user-content-download-html5-source-file)
-  * [Download HTML5 output file](#user-content-download-html5-output-file)
-  * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
-  * [Convert MathML/LaTeX/AsciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
+  * **Equations**
+    * [Convert MathML/LaTeX/AsciiMath](#user-content-convert-mathmllatexasciimath)
+    * [Get Equation as JSON](#user-content-get-equation-as-json)
+    * [Download component](#user-content-download-component)
+    * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
+    * [Convert MathML/LaTeX/AsciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
+  * **HTML5 Uploads**
+    * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
+    * [Get HTML5 as JSON](#user-content-get-html5-as-json)
+    * [Download HTML5 source file](#user-content-download-html5-source-file)
+    * [Download HTML5 output file](#user-content-download-html5-output-file)
+  * **Users**
+  * Register
+  * Login
+  * Logout
 * [Data Types](#data-types)
   * [Equation](#user-content-equation)
   * [HTML5](#user-content-html5)
