@@ -13,9 +13,9 @@
     * [Download HTML5 source file](#user-content-download-html5-source-file)
     * [Download HTML5 output file](#user-content-download-html5-output-file)
   * **Users**
-  * Register
-  * Login
-  * Logout
+    * Register
+    * Login
+    * Logout
 * [Data Types](#data-types)
   * [Equation](#user-content-equation)
   * [HTML5](#user-content-html5)
@@ -253,5 +253,12 @@ id | integer | id of feedback
 comments | string | feedback
 equation | integer | equation ID
 components | array | array of [components](#component)
+createdAt | timestamp | time and date feedback was created
+updatedAt | timestamp | time and date feedback was updated
+
+### User
+| Name | Type | Description
+----|------|----
+id | integer | id of user
 createdAt | timestamp | time and date feedback was created
 updatedAt | timestamp | time and date feedback was updated
