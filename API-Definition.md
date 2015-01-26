@@ -42,6 +42,7 @@ svg | no | boolean
 png | no | boolean
 mml | no | boolean
 description | no | boolean
+access_token | no | string
 
 #### Response
 
@@ -113,6 +114,7 @@ Parameter | Required?  | Data type
 ----|------|----
 outputFormat | yes | enum ('svg', 'png', 'description', 'mml')
 html5 | yes | file
+access_token | no | string
 
 #### Response
 
@@ -177,6 +179,7 @@ Parameter | Required?  | Data type
 equation | yes | integer
 comments | yes | string
 components | no | integer or array of integers
+access_token | no | string
 
 #### Response
 
