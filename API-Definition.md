@@ -150,7 +150,7 @@ Accessible SVG file
 
 ***
 
-#### Get a list of equations associated with a user
+#### User Equations
 
 `GET https://api.mathmlcloud.org/myEquations`
 
@@ -231,7 +231,7 @@ HTML5 file with all equations replaced with selected output format.
 
 ***
 
-#### Get a list of uploads associated with a user
+#### User Uploads
 
 `GET https://api.mathmlcloud.org/myUploads`
 
