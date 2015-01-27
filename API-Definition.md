@@ -15,7 +15,7 @@
   * **[Users](#user-content-users)**
     * [Register](#user-content-register-user)
     * [Login](#user-content-login-user)
-    * Logout
+    * [Logout](#user-content-logout-user)
 * [Data Types](#data-types)
   * [Equation](#user-content-equation)
   * [HTML5](#user-content-html5)
