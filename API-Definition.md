@@ -35,13 +35,13 @@ If you are running the system in your own server environment, the URLs will begi
 
 ## Resource Descriptions
 
-## Equations 
+### Equations 
 
-### Convert MathML/LaTeX/AsciiMath
+#### Convert MathML/LaTeX/AsciiMath
 
 `POST https://api.mathmlcloud.org/equation`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -53,11 +53,11 @@ mml | no | boolean
 description | no | boolean
 access_token | no | string
 
-#### Response
+##### Response
 
 [Equation as JSON](#equation)
 
-#### Convert Math Example 
+##### Convert Math Example 
 
 Ascii input
 
@@ -69,21 +69,21 @@ JSON Response:
 
 ***
 
-### Get Equation as JSON
+#### Get Equation as JSON
 
 `GET https://api.mathmlcloud.org/equation/:id`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
 :id | yes | string
 
-#### Response
+##### Response
 
 [Equation as JSON](#equation)
 
-#### Equation as JSON Example
+##### Equation as JSON Example
 
     curl https://api.mathmlcloud.org/equation/5488dbf432d2e2e1286d580b
 
@@ -93,7 +93,7 @@ Response:
 
 ***
 
-### Download component
+#### Download component
 
 `GET https://api.mathmlcloud.org/component/:id`
 
@@ -101,7 +101,7 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-#### Response
+##### Response
 
 Component as a file or a string. 
 
@@ -116,7 +116,7 @@ description | string
 
 ## HTML5 Uploads
 
-### Convert equations in HTML5
+#### Convert equations in HTML5
 Upload an HTML5 file and all MathML, LaTeX, and Ascii Math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
 `POST https://api.mathmlcloud.org/html5`
@@ -127,17 +127,17 @@ outputFormat | yes | enum ('svg', 'png', 'description', 'mml')
 html5 | yes | file
 access_token | no | string
 
-#### Response
+##### Response
 
 202 Accepted [HTML5 as JSON](#html5)
 
-#### Example HTML5 Upload
+##### Example HTML5 Upload
 
     curl -F "outputFormat=svg" -F "html5=@asciimath.html" https://api.mathmlcloud.org/html5
 
 ***
 
-### Get HTML5 as JSON
+#### Get HTML5 as JSON
 
 `GET https://api.mathmlcloud.org/html5/:id`
 
@@ -145,13 +145,13 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-#### Response
+##### Response
 
 [HTML5 as JSON](#html5)
 
 ***
 
-### Download HTML5 source file
+#### Download HTML5 source file
 
 `GET https://api.mathmlcloud.org/html5/:id/source`
 
@@ -159,13 +159,13 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-#### Response
+##### Response
 
 Original HTML5 file.
 
 ***
 
-### Download HTML5 output file
+#### Download HTML5 output file
 
 `GET https://api.mathmlcloud.org/html5/:id/output`
 
@@ -173,17 +173,17 @@ Parameter | Required?  | Data type
 ----|------|----
 id | yes | string 
 
-#### Response
+##### Response
 
 HTML5 file with all equations replaced with selected output format.
 
 ***
 
-### Submit feedback for equation
+#### Submit feedback for equation
 
 `POST https://api.mathmlcloud.org/feedback`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -192,34 +192,34 @@ comments | yes | string
 components | no | integer or array of integers
 access_token | no | string
 
-#### Response
+##### Response
 
 [Feedback as JSON](#feedback)
 
 ***
 
-### Convert MathML/LaTeX/AsciiMath to SVG file
+#### Convert MathML/LaTeX/AsciiMath to SVG file
 
 `POST https://api.mathmlcloud.org/equation/svg`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
 math | yes | string
 mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 
-#### Response
+##### Response
 
 Accessible SVG file
 
-## Users
+### Users
 
-### Register User
+#### Register User
 
 `POST https://api.mathmlcloud.org/user`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -231,32 +231,32 @@ organizationTypes | no | enum ("K-12 Education", "Post-Secondary Education", "Le
 termsOfService | yes | boolean
 role | string | enum ("user")
 
-#### Response
+##### Response
 
 [User as JSON](#user-content-user)
 
-### Login user
+#### Login user
 
 `POST https://api.mathmlcloud.org/login`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
 username | yes | string
 password | yes | string
 
-### Logout user
+#### Logout user
 
 `GET https://api.mathmlcloud.org/logout`
 
-#### Parameters
+##### Parameters
 
 Parameter | Required?  | Data type
 ----|------|----
 access_token | yes | string
 
-#### Response
+##### Response
 
 String, "logout successful"
 
