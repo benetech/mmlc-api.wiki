@@ -260,12 +260,13 @@ updatedAt | timestamp | time and date feedback was updated
 | Name | Type | Description
 ----|------|----
 id | integer | id of user
-firstName | string | First Name
-lastName | string | Last Name
-username | string | Email Address of User
-organizationTypes | array | All Organization Types
+firstName | string | First name
+lastName | string | Last name
+username | string | Email address of user
+organization | string | Name of organization
+organizationTypes | array | All organization types
 termsOfService | boolean | User has agreed to the terms of service
 role | string | Currently, user is the only supported role
-access_token | string | Access token for associating records with user ,"id":"54c7ce5961329ade89883024"}
+access_token | string | Access token for user
 createdAt | timestamp | time and date feedback was created
 updatedAt | timestamp | time and date feedback was updated
