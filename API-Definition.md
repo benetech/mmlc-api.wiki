@@ -287,7 +287,7 @@ firstName | string | First name
 lastName | string | Last name
 username | string | Email address of user
 organization | string | Name of organization
-organizationTypes | array | All organization types
+organizationTypes | array | Organization types
 termsOfService | boolean | User has agreed to the terms of service
 role | string | Currently, user is the only supported role
 access_token | string | Access token for user
