@@ -150,6 +150,22 @@ Accessible SVG file
 
 ***
 
+#### Get a list of equations associated with a user
+
+`GET https://api.mathmlcloud.org/myEquations`
+
+##### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+access_token | yes | string
+
+##### Response
+
+Array of [Equations](#user-content-user) as JSON
+
+***
+
 ## HTML5 Uploads
 
 #### Convert equations in HTML5
@@ -212,6 +228,22 @@ id | yes | string
 ##### Response
 
 HTML5 file with all equations replaced with selected output format.
+
+***
+
+#### Get a list of uploads associated with a user
+
+`GET https://api.mathmlcloud.org/myUploads`
+
+##### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+access_token | yes | string
+
+##### Response
+
+Array of [HTML5 Uploads](#user-content-html5) as JSON
 
 ***
 
