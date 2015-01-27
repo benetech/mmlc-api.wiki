@@ -35,6 +35,8 @@ If you are running the system in your own server environment, the URLs will begi
 
 ## Resource Descriptions
 
+## Equations 
+
 ### Convert MathML/LaTeX/AsciiMath
 
 `POST https://api.mathmlcloud.org/equation`
