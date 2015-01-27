@@ -13,7 +13,7 @@
     * [Download HTML5 source file](#user-content-download-html5-source-file)
     * [Download HTML5 output file](#user-content-download-html5-output-file)
   * **[Users](#user-content-users)**
-    * Register
+    * [Register](#user-content-register-user)
     * Login
     * Logout
 * [Data Types](#data-types)
