@@ -112,6 +112,8 @@ description | string
 
 ***
 
+## HTML5 Uploads
+
 ### Convert equations in HTML5
 Upload an HTML5 file and all MathML, LaTeX, and Ascii Math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
