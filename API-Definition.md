@@ -12,7 +12,7 @@
     * [Get HTML5 as JSON](#user-content-get-html5-as-json)
     * [Download HTML5 source file](#user-content-download-html5-source-file)
     * [Download HTML5 output file](#user-content-download-html5-output-file)
-  * **Users**
+  * **[Users](#user-content-users)**
     * Register
     * Login
     * Logout
