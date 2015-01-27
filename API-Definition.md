@@ -228,7 +228,7 @@ role | string | enum ("user")
 
 #### Response
 
-[User as JSON](#user)
+[User as JSON](#user-content-user)
 
 ***
 
