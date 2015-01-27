@@ -21,6 +21,7 @@
   * [HTML5](#user-content-html5)
   * [Component](#user-content-component)
   * [Feedback](#user-content-feedback)
+  * [User](#user-content-user)
 
 ***
 
