@@ -14,7 +14,7 @@
     * [Download HTML5 output file](#user-content-download-html5-output-file)
   * **[Users](#user-content-users)**
     * [Register](#user-content-register-user)
-    * Login
+    * [Login](#user-content-login-user)
     * Logout
 * [Data Types](#data-types)
   * [Equation](#user-content-equation)
