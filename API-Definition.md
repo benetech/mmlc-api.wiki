@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Base Path](#user-content-base-path-httpmathml-cloudcloudappnet)
 * [Resource Descriptions](#resource-descriptions)
-  * **Equations**
+  * **[Equations](#user-content-equations)**
     * [Convert MathML/LaTeX/AsciiMath](#user-content-convert-mathmllatexasciimath)
     * [Get Equation as JSON](#user-content-get-equation-as-json)
     * [Download component](#user-content-download-component)
