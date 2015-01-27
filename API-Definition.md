@@ -114,6 +114,42 @@ description | string
 
 ***
 
+#### Submit feedback for equation
+
+`POST https://api.mathmlcloud.org/feedback`
+
+##### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+equation | yes | integer
+comments | yes | string
+components | no | integer or array of integers
+access_token | no | string
+
+##### Response
+
+[Feedback as JSON](#feedback)
+
+***
+
+#### Convert MathML/LaTeX/AsciiMath to SVG file
+
+`POST https://api.mathmlcloud.org/equation/svg`
+
+##### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+math | yes | string
+mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
+
+##### Response
+
+Accessible SVG file
+
+***
+
 ## HTML5 Uploads
 
 #### Convert equations in HTML5
@@ -178,40 +214,6 @@ id | yes | string
 HTML5 file with all equations replaced with selected output format.
 
 ***
-
-#### Submit feedback for equation
-
-`POST https://api.mathmlcloud.org/feedback`
-
-##### Parameters
-
-Parameter | Required?  | Data type
-----|------|----
-equation | yes | integer
-comments | yes | string
-components | no | integer or array of integers
-access_token | no | string
-
-##### Response
-
-[Feedback as JSON](#feedback)
-
-***
-
-#### Convert MathML/LaTeX/AsciiMath to SVG file
-
-`POST https://api.mathmlcloud.org/equation/svg`
-
-##### Parameters
-
-Parameter | Required?  | Data type
-----|------|----
-math | yes | string
-mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
-
-##### Response
-
-Accessible SVG file
 
 ### Users
 
