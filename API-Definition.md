@@ -7,7 +7,7 @@
     * [Download component](#user-content-download-component)
     * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
     * [Convert MathML/LaTeX/AsciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
-  * **HTML5 Uploads**
+  * **[HTML5 Uploads](#user-content-html5-uploads)**
     * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
     * [Get HTML5 as JSON](#user-content-get-html5-as-json)
     * [Download HTML5 source file](#user-content-download-html5-source-file)
