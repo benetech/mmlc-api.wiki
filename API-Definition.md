@@ -208,6 +208,28 @@ mathType | yes | enum ('AsciiMath', 'MathML', 'TeX')
 
 Accessible SVG file
 
+## Users
+
+### Register User
+
+`POST https://api.mathmlcloud.org/user`
+
+#### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+firstName | yes | string
+lastName | yes | string
+username | string | email address
+organization | string | sting
+organizationTypes | no | enum ("K-12 Education", "Post-Secondary Education", "Learning Management System", "Academic Administration", "Original Content Author", "Publisher / Product Owner", "Service Provider", "Classroom Instructor", "Other")
+termsOfService | yes | boolean
+role | string | enum ("user")
+
+#### Response
+
+[User as JSON](#user)
+
 ***
 
 ## Data Types
