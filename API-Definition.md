@@ -242,9 +242,19 @@ Parameter | Required?  | Data type
 username | yes | string
 password | yes | string
 
+### Logout user
+
+`GET https://api.mathmlcloud.org/logout`
+
+#### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+access_token | yes | string
+
 #### Response
 
-[User as JSON](#user-content-user)
+String, "logout successful"
 
 ***
 
