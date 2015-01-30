@@ -8,6 +8,7 @@
     * [Submit feedback for equation](#user-content-submit-feedback-for-equation)
     * [Convert MathML/LaTeX/AsciiMath to SVG file](#user-content-convert-mathmllatexasciimath-to-svg-file)
     * [Get a User's Equations](#user-content-get-a-users-equations)
+    * [Get a User's Feedback](#user-content-get-a-users-feedback)
   * **[HTML5 Uploads](#user-content-html5-uploads)**
     * [Convert equations in HTML5](#user-content-convert-equations-in-html5)
     * [Get HTML5 as JSON](#user-content-get-html5-as-json)
@@ -165,6 +166,22 @@ access_token | yes | string
 ##### Response
 
 Array of [Equations](#user-content-user) as JSON
+
+***
+
+#### Get a User's Feedback
+
+`GET https://api.mathmlcloud.org/myFeedback`
+
+##### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+access_token | yes | string
+
+##### Response
+
+Array of [Feedback](#user-content-feedback) as JSON
 
 ***
 
