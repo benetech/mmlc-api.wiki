@@ -351,6 +351,10 @@ Parameter | Required?  | Data type
 username | yes | string
 password | yes | string
 
+##### Response
+
+[User as JSON](#user-content-user)
+
 #### Logout user
 
 `GET https://api.mathmlcloud.org/logout`
