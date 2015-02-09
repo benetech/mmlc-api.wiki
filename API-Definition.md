@@ -340,6 +340,8 @@ role | string | enum ("user")
 
 [User as JSON](#user-content-user)
 
+***
+
 #### Login user
 
 `POST https://api.mathmlcloud.org/login`
@@ -354,6 +356,8 @@ password | yes | string
 ##### Response
 
 [User as JSON](#user-content-user)
+
+***
 
 #### Logout user
 
