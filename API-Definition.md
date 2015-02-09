@@ -1,5 +1,6 @@
 ## Table of Contents
 * [Base Path](#user-content-base-path-httpmathml-cloudcloudappnet)
+* [Authentication](#user-content-authentication)
 * [Resource Descriptions](#resource-descriptions)
   * **[Equations](#user-content-equations)**
     * [Convert MathML/LaTeX/AsciiMath](#user-content-convert-mathmllatexasciimath)
@@ -39,9 +40,10 @@ If you are running the system in your own server environment, the URLs will begi
 ## Authentication
 
 To associate equations, uploads, and feedback with a user:
+
 1. [Register](#user-content-register-user),
-2. [Login](#user-content-login-user),
-3. Send the user's access token with any POSTS to [equation](#user-content-convert-mathmllatexasciimath), [HTML5](#user-content-convert-equations-in-html5), or [feedback](#user-content-submit-feedback-for-equation).
+1. [Login](#user-content-login-user),
+1. Send the user's access token with any POSTS to [equation](#user-content-convert-mathmllatexasciimath), [HTML5](#user-content-convert-equations-in-html5), or [feedback](#user-content-submit-feedback-for-equation).
 
 You can also get reports of equations, HTML5 uploads, and feedback submitted by the user by calling [my equations](#user-content-get-a-users-equations), [my feedback](#user-content-get-a-users-feedback), or [my uploads](#user-content-get-a-users-uploads) respectively.
 
