@@ -1,5 +1,5 @@
 ## Table of Contents
-* [Base Path](#user-content-base-path-httpmathml-cloudcloudappnet)
+* [Base Path](#user-content-base-path)
 * [Authentication](#user-content-authentication)
 * [Resource Descriptions](#resource-descriptions)
   * **[Equations](#user-content-equations)**
