@@ -31,7 +31,7 @@
 
 ## Base Path 
 
-In the hosted version of the MathML Cloud API, the URLs begin with https://api.mathmlcloud.org/.
+In the hosted version of the MathML Cloud API, the URLs begin with https://mathmlcloud.org/.
 
 If you are running the system in your own server environment, the URLs will begin with the hostname that you have defined. 
 
@@ -53,7 +53,7 @@ You can also get reports of equations, HTML5 uploads, and feedback submitted by 
 
 #### Convert MathML/LaTeX/AsciiMath
 
-`POST https://api.mathmlcloud.org/equation`
+`POST https://mathmlcloud.org/equation`
 
 ##### Parameters
 
@@ -75,11 +75,11 @@ access_token | no | string
 
 Ascii input
 
-    curl -X POST -d "math=a*b" -d "mathType=AsciiMath" -d "png=true" -d "description=true" https://api.mathmlcloud.org/equation
+    curl -X POST -d "math=a*b" -d "mathType=AsciiMath" -d "png=true" -d "description=true" https://mathmlcloud.org/equation
 
 JSON Response: 
 
-    { "cloudUrl" : "https://api.mathmlcloud.org/equation/5488dbf432d2e2e1286d580b",
+    { "cloudUrl" : "https://mathmlcloud.org/equation/5488dbf432d2e2e1286d580b",
     "components" : [ { "createdAt" : "2014-12-10T23:49:16.246Z",
         "equation" : "5488dbf432d2e2e1286d580b",
         "format" : "png",
@@ -106,7 +106,7 @@ JSON Response:
 
 #### Get Equation as JSON
 
-`GET https://api.mathmlcloud.org/equation/:id`
+`GET https://mathmlcloud.org/equation/:id`
 
 ##### Parameters
 
@@ -120,7 +120,7 @@ Parameter | Required?  | Data type
 
 ##### Equation as JSON Example
 
-    curl https://api.mathmlcloud.org/equation/5488dbf432d2e2e1286d580b
+    curl https://mathmlcloud.org/equation/5488dbf432d2e2e1286d580b
 
 Response:
 
@@ -150,7 +150,7 @@ Response:
 
 #### Download component
 
-`GET https://api.mathmlcloud.org/component/:id`
+`GET https://mathmlcloud.org/component/:id`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -171,7 +171,7 @@ description | string
 
 #### Submit feedback for equation
 
-`POST https://api.mathmlcloud.org/feedback`
+`POST https://mathmlcloud.org/feedback`
 
 ##### Parameters
 
@@ -190,7 +190,7 @@ access_token | no | string
 
 #### Convert MathML/LaTeX/AsciiMath to SVG file
 
-`POST https://api.mathmlcloud.org/equation/svg`
+`POST https://mathmlcloud.org/equation/svg`
 
 ##### Parameters
 
@@ -207,7 +207,7 @@ Accessible SVG file
 
 #### Get a User's Equations
 
-`GET https://api.mathmlcloud.org/myEquations`
+`GET https://mathmlcloud.org/myEquations`
 
 ##### Parameters
 
@@ -223,7 +223,7 @@ Array of [Equations](#user-content-user) as JSON
 
 #### Get a User's Feedback
 
-`GET https://api.mathmlcloud.org/myFeedback`
+`GET https://mathmlcloud.org/myFeedback`
 
 ##### Parameters
 
@@ -242,7 +242,7 @@ Array of [Feedback](#user-content-feedback) as JSON
 #### Convert equations in HTML5
 Upload an HTML5 file and all MathML, LaTeX, and Ascii Math equations embedded in the file will be replaced by the chosen format. Because conversion can take a while, the process is asynchronous. After uploading, poll [HTML5 as JSON](#html5-as-json) until status is 'completed.' The converted HTML5 will be available for download at that point.
 
-`POST https://api.mathmlcloud.org/html5`
+`POST https://mathmlcloud.org/html5`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -256,13 +256,13 @@ access_token | no | string
 
 ##### Example HTML5 Upload
 
-    curl -F "outputFormat=svg" -F "html5=@asciimath.html" https://api.mathmlcloud.org/html5
+    curl -F "outputFormat=svg" -F "html5=@asciimath.html" https://mathmlcloud.org/html5
 
 ***
 
 #### Get HTML5 as JSON
 
-`GET https://api.mathmlcloud.org/html5/:id`
+`GET https://mathmlcloud.org/html5/:id`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -276,7 +276,7 @@ id | yes | string
 
 #### Download HTML5 source file
 
-`GET https://api.mathmlcloud.org/html5/:id/source`
+`GET https://mathmlcloud.org/html5/:id/source`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -290,7 +290,7 @@ Original HTML5 file.
 
 #### Download HTML5 output file
 
-`GET https://api.mathmlcloud.org/html5/:id/output`
+`GET https://mathmlcloud.org/html5/:id/output`
 
 Parameter | Required?  | Data type
 ----|------|----
@@ -304,7 +304,7 @@ HTML5 file with all equations replaced with selected output format.
 
 #### Get a User's Uploads
 
-`GET https://api.mathmlcloud.org/myUploads`
+`GET https://mathmlcloud.org/myUploads`
 
 ##### Parameters
 
@@ -322,7 +322,7 @@ Array of [HTML5 Uploads](#user-content-html5) as JSON
 
 #### Register User
 
-`POST https://api.mathmlcloud.org/user`
+`POST https://mathmlcloud.org/user`
 
 ##### Parameters
 
@@ -344,7 +344,7 @@ role | string | enum ("user")
 
 #### Login user
 
-`POST https://api.mathmlcloud.org/login`
+`POST https://mathmlcloud.org/login`
 
 ##### Parameters
 
@@ -361,7 +361,7 @@ password | yes | string
 
 #### Logout user
 
-`GET https://api.mathmlcloud.org/logout`
+`GET https://mathmlcloud.org/logout`
 
 ##### Parameters
 
