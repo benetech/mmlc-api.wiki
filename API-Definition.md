@@ -188,6 +188,21 @@ access_token | no | string
 
 ***
 
+POST https://mathmlcloud.org/equation/:id/feedback`
+
+##### Parameters
+
+Parameter | Required?  | Data type
+----|------|----
+comments | yes | string
+components | no | integer or array of integers
+access_token | no | string
+
+##### Response
+
+[Feedback as JSON](#feedback)
+
+***
 #### Convert MathML/LaTeX/AsciiMath to SVG file
 
 `POST https://mathmlcloud.org/equation/svg`
